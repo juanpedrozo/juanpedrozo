@@ -1,9 +1,9 @@
-🔭 Atualmente estou trabalhando em: Projetos backend com Java e Spring Boot
-👯 Procuro colaborar em: Projetos open source de backend e desenvolvimento web
-🤝 Busco ajuda com: Java, Spring Boot e arquitetura de software
-🌱 Atualmente estou aprendendo: Java, Spring Boot, Angular, MySQL e Python
-💬 Pergunte-me sobre: Java, bancos de dados, redes e desenvolvimento web
-⚡ Curiosidade: Sou estudante de Engenharia de Software e técnico em Redes de Computadores
+🔹 Atualmente trabalho em projetos backend com Java e Spring Boot<br>
+🔹 Procuro colaborar em projetos open source de backend e desenvolvimento web<br>
+🔹 Estou aprimorando meus conhecimentos em Java e arquitetura de software<br>
+🔹 Atualmente estudo Java, Spring Boot, Angular, MySQL e Python<br>
+🔹 Posso contribuir com conhecimentos em Java, bancos de dados e redes<br>
+🔹 Sou estudante de Engenharia de Software e técnico em Redes de Computadores<br>
 
 
 
