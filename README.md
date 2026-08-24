@@ -1,5 +1,10 @@
-# 💫 About Me:
-🔭 I’m currently working on: Backend projects with Java and Spring Boot<br>👯 I’m looking to collaborate on: Open-source backend and web projects<br>🤝 I’m looking for help with: Java, Spring Boot and software architecture<br>🌱 I’m currently learning: Java, Spring Boot, Angular, MySQL and Python<br>💬 Ask me about: Java, databases, networks and web development<br>⚡ Fun fact: I’m a Software Engineering student with a background in Computer Networks
+🔭 Atualmente estou trabalhando em: Projetos backend com Java e Spring Boot
+👯 Procuro colaborar em: Projetos open source de backend e desenvolvimento web
+🤝 Busco ajuda com: Java, Spring Boot e arquitetura de software
+🌱 Atualmente estou aprendendo: Java, Spring Boot, Angular, MySQL e Python
+💬 Pergunte-me sobre: Java, bancos de dados, redes e desenvolvimento web
+⚡ Curiosidade: Sou estudante de Engenharia de Software e tenho formação técnica em Redes de Computadores
+
 
 
 ## 🌐 Socials:
