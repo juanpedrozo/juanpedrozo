@@ -3,7 +3,7 @@
 🤝 Busco ajuda com: Java, Spring Boot e arquitetura de software
 🌱 Atualmente estou aprendendo: Java, Spring Boot, Angular, MySQL e Python
 💬 Pergunte-me sobre: Java, bancos de dados, redes e desenvolvimento web
-⚡ Curiosidade: Sou estudante de Engenharia de Software e tenho formação técnica em Redes de Computadores
+⚡ Curiosidade: Sou estudante de Engenharia de Software e técnico em Redes de Computadores
 
 
 
